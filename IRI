@@ -1,0 +1,388 @@
+IRI — COMPLETE ALL-IN-ONE CREATIVE & AI WORKSPACE
+Unified product requirements, architecture, and build roadmap
+Version 3 — includes photo, vector, video, animation, audio/voice, coding, phone and PC
+
+============================================================
+1. THE CORE IDEA
+============================================================
+
+IRI is one unified application and workspace. It is not merely a chat assistant and it must not require the user to open separate editing apps or visit separate websites to do ordinary work.
+
+The user can speak or type a request in Bengali or English. IRI understands the goal, chooses the appropriate tools inside its own workspace, performs the work, and presents the result in IRI.
+
+Examples:
+- “IRI, clean the noise from this voice recording, make the voice clearer, add gentle reverb, and export it.”
+- “IRI, edit this video with a cinematic look, improve the colors, add captions, and export.”
+- “IRI, remove the background from this photo and replace it with a studio background.”
+- “IRI, make an original 2D cartoon animation from this story.”
+- “IRI, build a fashion-brand app and website, test them, and show me a preview.”
+
+The user should not need to operate Photoshop, Illustrator, Premiere, After Effects, Blender, Audacity, a code editor, or an external AI website separately. Their useful capabilities should be available through IRI's own interface and internal tool panels.
+
+IMPORTANT TECHNICAL MEANING:
+“One app” means one product, one interface, one project/file system, one task manager, and one consistent workflow. Internally, IRI can contain multiple editing engines, rendering components, codecs, and AI models. These should be integrated into IRI rather than presented as separate apps. Use components only when their licenses allow the intended integration and distribution.
+
+============================================================
+2. ONE CENTRAL AI + FULL STUDIO WORKSPACES
+============================================================
+
+IRI has a central voice/text assistant and these integrated workspaces:
+
+A. IRI PHOTO STUDIO
+- Layers, groups, masks, blend modes, opacity, clipping and adjustment layers.
+- Selection tools, lasso, magic selection, crop, transform, rotate, perspective and resize.
+- Brushes, eraser, clone/heal/retouch tools, paint and drawing tools.
+- Background removal/replacement and supported object cleanup.
+- Color correction, curves, levels, hue/saturation, white balance, exposure and color grading.
+- Filters, blur, sharpening, denoise, lighting effects and compositing.
+- Text, shapes, guides, grids, rulers and alignment.
+- RAW/image import where supported; PNG, JPEG, WebP, TIFF and layered project export where supported.
+- AI image generation and instruction-based editing, subject to available local models and hardware.
+- Non-destructive editing and undo/redo history.
+
+B. IRI VECTOR & ILLUSTRATION STUDIO
+- Pen/path tools, nodes, bezier curves, shapes, fills, strokes and gradients.
+- Vector layers, groups, clipping masks, boolean operations and transforms.
+- Typography, text-on-path, kerning, alignment and layout.
+- Logo, icon, poster, illustration and brand-asset creation.
+- Artboards, rulers, grids, snapping and reusable components.
+- SVG/PDF export and raster export.
+- AI-assisted concept generation and vectorization where supported.
+
+C. IRI VIDEO STUDIO
+- Multi-track timeline for video, audio, titles, graphics and overlays.
+- Import, trim, split, ripple edit, join, crop, rotate, scale and speed controls.
+- Transitions, keyframes, motion controls, masks and compositing.
+- Color correction and grading: exposure, contrast, curves, white balance, saturation and scopes where practical.
+- Stabilization, denoise, sharpening and supported visual effects.
+- Captions/subtitles, title templates, text animation and speech-to-text captions.
+- Audio mixing, volume automation, fades, ducking and synchronization.
+- Proxy workflow for large files, preview quality settings and background rendering.
+- Export presets, frame rate, resolution, bitrate and common formats.
+
+D. IRI ANIMATION & MOTION STUDIO
+- 2D frame-by-frame animation, timeline, onion skinning and layers.
+- Keyframe animation, curves, easing, motion paths and rigging.
+- Character design, skeletons, lip-sync and facial/pose controls where supported.
+- 3D workspace: modeling, materials, lighting, cameras, scene composition and rendering, added in later phases.
+- Storyboards, scene planning, reusable characters and assets.
+- Motion graphics, titles, transitions and compositing.
+- Export image sequences and common video formats.
+- AI-assisted story-to-scenes and animation workflows using available models.
+- Create original characters and designs; do not copy protected characters or reproduce a particular studio's exact style.
+
+E. IRI AUDIO & VOICE STUDIO — REQUIRED CORE WORKSPACE
+Audio editing must be a full workspace, not just a single “voice cleaner” button.
+
+Recording and editing:
+- Record voice from supported phone/PC microphones with input selection and level meters.
+- Import audio and video audio tracks.
+- Waveform and multi-track timeline editing.
+- Cut, split, trim, join, duplicate, move, fade in/out, crossfade and time-stretch.
+- Non-destructive editing, undo/redo, markers and project save/restore.
+
+Voice cleaning and repair:
+- Background-noise reduction.
+- Hum and hiss reduction.
+- Click/pop removal and supported plosive reduction.
+- De-reverb / room-echo reduction where a suitable model is available.
+- Wind-noise reduction where supported.
+- Voice isolation from supported mixed recordings.
+- De-clip and restoration tools where supported.
+- Automatic silence detection and removal with user review.
+- Breath and mouth-noise reduction where supported.
+- Voice activity detection and speech segmentation.
+
+Voice enhancement and effects:
+- Equalizer (parametric and graphic).
+- Compressor, limiter, expander and gate.
+- De-esser.
+- Pitch correction and pitch shifting.
+- Formant controls where supported.
+- Reverb, echo/delay, chorus, flanger, phaser and distortion.
+- Saturation, stereo width, pan, balance and volume automation.
+- Loudness normalization and peak/RMS/LUFS meters.
+- Presets for narration, podcast, singing, dialogue and clean voice; presets must be adjustable.
+- A/B comparison and before/after preview.
+
+Voice and speech AI:
+- Speech-to-text transcription in supported languages.
+- Text-to-speech with licensed voices.
+- Speaker diarization where supported.
+- Voice activity detection and subtitle generation.
+- Translation and dubbing workflows where supported.
+- Optional voice conversion only with consent and lawful rights; never impersonate someone without permission.
+- Voice cloning must require clear consent and safeguards; do not provide deceptive impersonation features.
+- Preserve the original recording and clearly label AI-generated or altered output.
+
+Music and sound:
+- Multi-track audio mixing.
+- Import music, ambience and sound effects.
+- MIDI support and virtual instruments can be considered for later versions.
+- Basic sound design, automation, bus/group routing and mastering chain.
+- Export WAV, MP3, FLAC and other formats where licensed codecs support them.
+- Sample rate, bit depth, channel and loudness options.
+
+F. IRI DEVELOPMENT STUDIO
+- Code editor with syntax highlighting, search, file explorer and project tabs.
+- Project generation from plain-language instructions.
+- Create websites, Android apps and supported desktop apps.
+- Terminal/build runner in a controlled workspace.
+- Debugging, logs, tests, dependency management and error explanations.
+- Live preview for websites and app previews where supported.
+- Git/version history and restore points.
+- Project templates, asset manager and documentation.
+- Ask before installing packages, running risky commands, deleting/overwriting files, publishing or spending money.
+- Generated code must be reviewed and tested; IRI must not claim a build succeeded unless it verifies success.
+
+G. IRI AI DESIGN & DOCUMENT STUDIO
+- Layout, presentation, document, poster, thumbnail and social-content tools.
+- Templates, typography, shapes, diagrams, tables and export.
+- AI assistance for drafting and arranging content.
+- Reuse assets from Photo, Vector, Audio and Video Studio.
+
+H. IRI FILE & PROJECT HUB
+- One internal project library for images, audio, video, animation, code and documents.
+- Folders, tags, search, versions, autosave and backups.
+- Import/export common file formats.
+- Clear indication of local-only, PC-synced, or cloud-stored files.
+- User controls for storage, retention and deletion.
+
+============================================================
+3. CENTRAL VOICE ASSISTANT
+============================================================
+
+- Always-available voice command button and text input.
+- Bengali and English speech recognition and spoken replies.
+- Wake-word listening may be optional and must be visibly controlled, permission-based and easy to turn off.
+- User can say a task naturally; IRI translates it into an action plan.
+- IRI can operate its own Photo, Vector, Video, Animation, Audio and Development workspaces.
+- IRI should ask a short clarification when the request is ambiguous.
+- Show what it is doing, what file it is changing, and where the result will be saved.
+- Provide cancel, pause, retry and undo where possible.
+- Do not pretend a task has completed before verifying the output.
+
+VOICE-OWNER SECURITY:
+- Optional speaker recognition may help personalize the experience, but voice matching is not secure proof of identity. Recordings and similar voices can fool it.
+- Sensitive actions require Android/PC authentication or explicit confirmation.
+- Never unlock a phone or bypass its lock using voice recognition alone.
+- Microphone indicator, mute control, permissions, and privacy settings are mandatory.
+- Do not secretly record or listen continuously.
+
+============================================================
+4. DEVICE-AWARE PHONE / PC / LOCAL PROCESSING
+============================================================
+
+IRI should choose the best available execution location based on task needs.
+
+PHONE:
+- Chat, voice, project browsing, light image edits, basic audio edits, simple video edits and supported Android actions.
+- Use the phone's GPU/CPU and memory only within safe practical limits.
+- If a task is too large, explain why and offer PC or other configured processing.
+
+PC:
+- Larger photo projects, complex multi-track video, advanced animation, 3D rendering, coding builds and large local AI models.
+- A secure IRI Desktop Companion may run tasks in user-approved folders.
+- The PC companion should report available CPU, GPU, RAM, storage and installed internal engines.
+- The user must approve file access and sensitive operations.
+
+LOCAL-FIRST PRINCIPLE:
+- Prefer local processing and models bundled with or installed as part of IRI when the device has enough resources.
+- Do not require the user to open a third-party app or website to complete an ordinary workflow.
+- Cloud processing should be optional and clearly identified, not silently used.
+- If the user chooses “local only,” IRI must not upload their files or send prompts to external AI services.
+- Some large AI models may require a one-time model download. This should happen inside IRI with clear size, storage and license information.
+- Updates and optional model downloads may require internet access.
+
+TASK ROUTER:
+1. Understand the request and expected output.
+2. Identify the internal tools, models, codecs and permissions required.
+3. Check phone, connected PC and configured local resources.
+4. Estimate processing time, memory, storage and battery use.
+5. Choose phone, PC or optional cloud based on user settings.
+6. Ask approval before paid, public, destructive, sensitive or external data-transfer actions.
+7. Execute and verify output.
+8. Report the result, location, limitations and any failed steps.
+
+Do not claim that a PC is connected if it is not. Do not claim every phone can run large models. If neither device can do the job locally, explain the limitation and offer a clearly labeled optional route.
+
+============================================================
+5. NO-EXTERNAL-APP / NO-EXTERNAL-WEBSITE PRODUCT REQUIREMENT
+============================================================
+
+User-facing requirement:
+- The user should work inside IRI.
+- No separate Photoshop/Illustrator/Premiere/After Effects/Blender/Audacity/code-editor app should be required for the integrated workflows.
+- No external AI website should be required for core workflows.
+- Tools should appear as native IRI panels, menus, timelines and editors.
+
+Engineering reality:
+- Building every image, audio, video, animation and coding engine from scratch is an enormous multi-year effort.
+- IRI can integrate licensed open-source engines and libraries internally, or develop its own modules.
+- AI models may be local, bundled, or downloaded through IRI. Some may need powerful PC hardware.
+- Do not secretly rely on an external AI provider if the user has selected local-only mode.
+- All third-party engine and model licenses must be checked before packaging or distribution.
+- Some advanced generative video/voice capabilities may not be practical offline on a phone. Show honest availability instead of pretending.
+
+============================================================
+6. PHONE CONTROL — WITH PLATFORM LIMITS
+============================================================
+
+Possible actions depend on Android version, device manufacturer and permissions:
+- Open supported apps and settings pages.
+- Adjust media volume through supported Android APIs.
+- Start supported media playback.
+- Help set wallpaper through approved system flows.
+- Use supported sharing, file selection and notification integrations.
+
+Restricted actions:
+- Unlocking a locked phone, bypassing authentication, silently changing protected settings, or controlling every other app is not generally available to ordinary apps.
+- Ask the user to confirm actions Android requires.
+- Never bypass system security or accessibility safeguards.
+
+============================================================
+7. SUGGESTED TECHNICAL ARCHITECTURE
+============================================================
+
+MOBILE:
+- Expo + React Native + TypeScript for the initial Android-first interface.
+- Some advanced native audio/video and device integrations may later require native Android modules or a dedicated native layer.
+
+DESKTOP:
+- A desktop application and secure local agent for Windows/macOS/Linux.
+- The desktop agent runs only in approved folders and with explicit permissions.
+
+CORE:
+- Modular application shell and workspace navigation.
+- Internal project/file system.
+- Task orchestration and capability detection.
+- Local processing engine manager.
+- Optional cloud connector, disabled in local-only mode.
+- Model manager for downloading, verifying, updating and removing local models.
+- Database and sync layer with secure authentication.
+- Crash reporting and user-controlled diagnostics.
+
+SECURITY:
+- Never put private API keys, passwords or Supabase service-role keys in a mobile app or public repository.
+- Store secrets in protected backend configuration.
+- Do not commit real .env files.
+- Use least-privilege permissions and secure file access.
+- Protect user projects and recordings by default.
+- Provide export and deletion controls.
+
+============================================================
+8. DEVELOPMENT ROADMAP
+============================================================
+
+This is a large platform. Build in tested milestones; do not try to implement every feature in one first release.
+
+PHASE 1 — PRODUCT FOUNDATION
+- GitHub repository, app shell, IRI branding, navigation, project hub, settings and task history.
+- Responsive design for phone and desktop layouts.
+- Test: app opens, navigates and saves a project without crashing.
+
+PHASE 2 — CENTRAL ASSISTANT
+- Bengali/English chat, command planning, task statuses and approval flow.
+- Test: understand a request and produce a reliable plan.
+
+PHASE 3 — VOICE INPUT/OUTPUT
+- Speech recognition, spoken response, microphone controls and permissions.
+- Test: Bengali voice command works in supported conditions.
+
+PHASE 4 — PHOTO + VECTOR
+- Build core layer editor and vector tools, then add local AI image features.
+- Test: edit, save, reopen and export a project.
+
+PHASE 5 — AUDIO & VOICE STUDIO
+- Recording, waveform, multi-track editing, EQ, compressor, noise reduction, de-esser, reverb, normalization and export.
+- Test: clean a sample voice recording and compare before/after.
+
+PHASE 6 — VIDEO STUDIO
+- Timeline, trim, tracks, titles, transitions, color and audio controls.
+- Test: edit and export a short sample.
+
+PHASE 7 — ANIMATION STUDIO
+- 2D timeline and keyframes first; then character rigging and selected 3D features.
+- Test: export a short original animation.
+
+PHASE 8 — DEVELOPMENT STUDIO
+- Code editor, project generation, preview, tests and build runner.
+- Test: create and run a small website project.
+
+PHASE 9 — PC COMPANION
+- Secure pairing, capability detection, approved folders and task handoff.
+- Test: send a safe test task from phone to PC and return the output.
+
+PHASE 10 — LOCAL AI & MODEL MANAGER
+- Add suitable local speech, image, coding and other models as hardware allows.
+- Test local-only mode with network disabled after required models are installed.
+
+PHASE 11 — PHONE INTEGRATIONS
+- Add supported Android actions with permissions and confirmation.
+- Test each action on real devices.
+
+PHASE 12 — HARDENING & RELEASE
+- Performance, privacy, licenses, backups, crash handling, accessibility and security.
+- Produce Android test builds and separate desktop installers.
+
+============================================================
+9. INITIAL REPOSITORY STRUCTURE
+============================================================
+
+iri/
+  apps/
+    mobile/
+    desktop/
+  packages/
+    core/
+    design-system/
+    project-system/
+    task-orchestrator/
+    media-engine/
+    model-manager/
+  src/
+    workspaces/
+      assistant/
+      photo/
+      vector/
+      video/
+      animation/
+      audio/
+      development/
+      documents/
+      file-hub/
+      phone/
+      pc-connection/
+    services/
+    storage/
+    security/
+  assets/
+  docs/
+  tests/
+  .env.example
+  README.md
+
+The exact structure can change as the implementation grows. Keep modules separate and testable.
+
+============================================================
+10. FIRST INSTRUCTION FOR A CODING ASSISTANT
+============================================================
+
+Build the foundation of an Android-first, all-in-one application named IRI using Expo React Native and TypeScript.
+
+Product requirements:
+IRI is one integrated creative and development workspace with a central Bengali/English voice-and-text assistant and integrated Photo, Vector, Video, Animation, Audio/Voice, Development, Documents, and File Hub workspaces. It must eventually support a secure PC companion and device-aware task routing.
+
+For the FIRST milestone only:
+- Create a polished, premium, responsive app shell.
+- Add central assistant screen with chat input and microphone button UI.
+- Add navigation to all named workspaces.
+- Each workspace must have a clearly labeled initial screen and honest “not implemented yet” state.
+- Add project/file hub, task history and privacy/settings screens.
+- Add a task model with draft, awaiting_approval, queued, running, completed, failed and cancelled states.
+- Add modular service interfaces for photo, vector, video, animation, audio, speech, coding, phone, PC and local model management.
+- Add a capability registry with phone, PC and local/cloud capability placeholders.
+- Do not fake features or show success for operations that have not run.
+- Do not add private API keys or service-role keys.
+- Add README with exact install, run and type-check commands.
+- Ensure the project typ
